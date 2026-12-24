@@ -33,7 +33,7 @@ K&K SweetTreats is a static website that showcases cakes and sweet treats. It le
 <img width="1890" height="902" alt="Screenshot 2026-12-24 215337" src="https://github.com/user-attachments/assets/dc0026a3-c7b1-41cb-a955-2439a9ed198d" />
 
 ### Add to Cart
-<img width="1920" height="1080" alt="Screenshot (1971)" src="https://github.com/user-attachments/assets/54cd5265-d1fa-40d6-a434-5e56bff586de" />
+<img width="1883" height="903" alt="Screenshot 2026-12-24 215352" src="https://github.com/user-attachments/assets/580fb1a6-d7b1-40b7-94b1-167ff4d7522a" />
 
 ## Note
 
