@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>WBDV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.min.js"></script>
+    <style>
+        /* CSS for the page fade transition */
+        .fade-out {
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        body {
+            transition: opacity 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo"><img src="images/logo1.jpg" alt="logo" class="Imglogo"></a>
+    <h1 id="GABRYZ">K&K SweetTreats</h1>
+    <nav class="navbar">
+        <a href="main.html" class="transition-link">Home</a>
+        <a href="about.html" class="transition-link">About</a>
+        <a href="products.rc.html" class="transition-link">Products</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div class="slides-container">
+        <div class="slide active">
+            <div class="content">
+                <span>Cakes That will</span>
+                <h3>Satisfy your Cravings</h3>  
+            </div>
+        </div>
+    </div>
+    <a href="products.rc.html"><button class="btn">Order Now</button></a>
+</section>
+
+<!-- JavaScript for smooth transition -->
+<script>
+    // Select all the links with the class 'transition-link'
+    const links = document.querySelectorAll('.transition-link');
+    
+    // Add event listener to each link
+    links.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault(); // Prevent the default link behavior
+            const targetUrl = e.target.getAttribute('href'); // Get the href attribute of the clicked link
+
+            // Trigger the fade-out effect
+            document.body.classList.add('fade-out');
+
+            // Wait for the fade-out effect to finish before navigating to the new page
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 500); // Match the duration of the transition (500ms)
+        });
+    });
+</script>
+
+</body>
+</html>
